@@ -39,87 +39,47 @@ http://113.236.51.96:4022/rtp/232.0.0.136:1234
 http://113.236.51.96:4022/rtp/232.0.0.173:1234
 #EXTINF:-1 tvg-id="CCTV-9纪录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV-9%E7%BA%AA%E5%BD%95.png" group-title="辽宁联通",CCTV-9纪录
 http://113.236.51.96:4022/rtp/232.0.0.137:1234
-#EXTINF:-1 tvg-id="CCTV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV1.png" group-title="湖南电信",CCTV1 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.151:9000
-#EXTINF:-1 tvg-id="CCTV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV1.png" group-title="湖南电信",CCTV1 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.151:1234
-#EXTINF:-1 tvg-id="CCTV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV1.png" group-title="北京联通",CCTV1 [北京联通]
+#EXTINF:-1 tvg-id="CCTV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV1.png" group-title="北京联通",CCTV1
 http://221.220.135.189:8168/rtp/239.3.1.129:8008
-#EXTINF:-1 tvg-id="CCTV10" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10.png" group-title="湖南电信",CCTV10 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.160:9000
-#EXTINF:-1 tvg-id="CCTV10" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10.png" group-title="湖南电信",CCTV10 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.160:1234
-#EXTINF:-1 tvg-id="CCTV10" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10.png" group-title="北京联通",CCTV10 [北京联通]
+#EXTINF:-1 tvg-id="CCTV10" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10.png" group-title="北京联通",CCTV10
 http://221.220.135.189:8168/rtp/239.3.1.63:8116
 #EXTINF:-1 tvg-id="CCTV10HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10HD.png" group-title="重庆联通",CCTV10HD
 http://27.8.16.109:10000/rtp/225.0.4.130:7980
 #EXTINF:-1 tvg-id="CCTV10SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV10SD.png" group-title="重庆联通",CCTV10SD
 http://27.8.16.109:10000/rtp/225.0.4.6:7980
-#EXTINF:-1 tvg-id="CCTV11" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV11.png" group-title="湖南电信",CCTV11 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.251:1234
-#EXTINF:-1 tvg-id="CCTV11" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV11.png" group-title="湖南电信",CCTV11 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.251:9000
-#EXTINF:-1 tvg-id="CCTV11" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV11.png" group-title="北京联通",CCTV11 [北京联通]
+#EXTINF:-1 tvg-id="CCTV11" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV11.png" group-title="北京联通",CCTV11
 http://221.220.135.189:8168/rtp/239.3.1.152:8120
 #EXTINF:-1 tvg-id="CCTV11HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV11HD.png" group-title="重庆联通",CCTV11HD
 http://27.8.16.109:10000/rtp/225.0.4.218:7980
 #EXTINF:-1 tvg-id="CCTV11SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV11SD.png" group-title="重庆联通",CCTV11SD
 http://27.8.16.109:10000/rtp/225.0.4.7:7980
-#EXTINF:-1 tvg-id="CCTV12" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12.png" group-title="湖南电信",CCTV12 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.162:1234
-#EXTINF:-1 tvg-id="CCTV12" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12.png" group-title="湖南电信",CCTV12 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.162:9000
-#EXTINF:-1 tvg-id="CCTV12" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12.png" group-title="北京联通",CCTV12 [北京联通]
+#EXTINF:-1 tvg-id="CCTV12" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12.png" group-title="北京联通",CCTV12
 http://221.220.135.189:8168/rtp/239.3.1.64:8124
 #EXTINF:-1 tvg-id="CCTV12HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12HD.png" group-title="重庆联通",CCTV12HD
 http://27.8.16.109:10000/rtp/225.0.4.129:7980
 #EXTINF:-1 tvg-id="CCTV12SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV12SD.png" group-title="重庆联通",CCTV12SD
 http://27.8.16.109:10000/rtp/225.0.4.8:7980
-#EXTINF:-1 tvg-id="CCTV13" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13.png" group-title="湖南电信",CCTV13 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.93:9000
-#EXTINF:-1 tvg-id="CCTV13" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13.png" group-title="湖南电信",CCTV13 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.93:1234
-#EXTINF:-1 tvg-id="CCTV13" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13.png" group-title="北京联通",CCTV13 [北京联通]
+#EXTINF:-1 tvg-id="CCTV13" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13.png" group-title="北京联通",CCTV13
 http://221.220.135.189:8168/rtp/239.3.1.124:8128
 #EXTINF:-1 tvg-id="CCTV13HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13HD.png" group-title="重庆联通",CCTV13HD
 http://27.8.16.109:10000/rtp/225.0.4.219:7980
 #EXTINF:-1 tvg-id="CCTV13SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV13SD.png" group-title="重庆联通",CCTV13SD
 http://27.8.16.109:10000/rtp/225.0.4.9:7980
-#EXTINF:-1 tvg-id="CCTV14" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14.png" group-title="湖南电信",CCTV14 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.164:1234
-#EXTINF:-1 tvg-id="CCTV14" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14.png" group-title="湖南电信",CCTV14 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.164:9000
-#EXTINF:-1 tvg-id="CCTV14" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14.png" group-title="北京联通",CCTV14 [北京联通]
+#EXTINF:-1 tvg-id="CCTV14" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14.png" group-title="北京联通",CCTV14
 http://221.220.135.189:8168/rtp/239.3.1.65:8132
 #EXTINF:-1 tvg-id="CCTV14HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14HD.png" group-title="重庆联通",CCTV14HD
 http://27.8.16.109:10000/rtp/225.0.4.128:7980
 #EXTINF:-1 tvg-id="CCTV14SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV14SD.png" group-title="重庆联通",CCTV14SD
 http://27.8.16.109:10000/rtp/225.0.4.10:7980
-#EXTINF:-1 tvg-id="CCTV15" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15.png" group-title="湖南电信",CCTV15 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.252:9000
-#EXTINF:-1 tvg-id="CCTV15" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15.png" group-title="湖南电信",CCTV15 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.252:1234
-#EXTINF:-1 tvg-id="CCTV15" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15.png" group-title="北京联通",CCTV15 [北京联通]
+#EXTINF:-1 tvg-id="CCTV15" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15.png" group-title="北京联通",CCTV15
 http://221.220.135.189:8168/rtp/239.3.1.153:8136
 #EXTINF:-1 tvg-id="CCTV15HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15HD.png" group-title="重庆联通",CCTV15HD
 http://27.8.16.109:10000/rtp/225.0.4.220:7980
 #EXTINF:-1 tvg-id="CCTV15SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV15SD.png" group-title="重庆联通",CCTV15SD
 http://27.8.16.109:10000/rtp/225.0.4.11:7980
-#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="湖南电信",CCTV16 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.98:9000
-#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="湖南电信",CCTV16 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.98:1234
-#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="北京联通",CCTV16 [北京联通]
+#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16.png" group-title="北京联通",CCTV16
 http://221.220.135.189:8168/rtp/239.3.1.184:8001
-#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16%204K.png" group-title="湖南电信",CCTV16 4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.200:9000
-#EXTINF:-1 tvg-id="CCTV16 4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV16%204K.png" group-title="湖南电信",CCTV16 4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.230:9000
-#EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV17.png" group-title="湖南电信",CCTV17 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.238:9000
-#EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV17.png" group-title="湖南电信",CCTV17 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.238:1234
-#EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV17.png" group-title="北京联通",CCTV17 [北京联通]
+#EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV17.png" group-title="北京联通",CCTV17
 http://221.220.135.189:8168/rtp/239.3.1.151:8144
 #EXTINF:-1 tvg-id="CCTV17HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV17HD.png" group-title="重庆联通",CCTV17HD
 http://27.8.16.109:10000/rtp/225.0.4.179:7980
@@ -129,67 +89,31 @@ http://27.8.16.109:10000/rtp/225.0.4.180:7980
 http://27.8.16.109:10000/rtp/225.0.4.74:7980
 #EXTINF:-1 tvg-id="CCTV1SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV1SD.png" group-title="重庆联通",CCTV1SD
 http://27.8.16.109:10000/rtp/225.0.4.1:7980
-#EXTINF:-1 tvg-id="CCTV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2.png" group-title="湖南电信",CCTV2 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.152:9000
-#EXTINF:-1 tvg-id="CCTV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2.png" group-title="湖南电信",CCTV2 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.152:1234
-#EXTINF:-1 tvg-id="CCTV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2.png" group-title="北京联通",CCTV2 [北京联通]
+#EXTINF:-1 tvg-id="CCTV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2.png" group-title="北京联通",CCTV2
 http://221.220.135.189:8168/rtp/239.3.1.60:8084
 #EXTINF:-1 tvg-id="CCTV2HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2HD.png" group-title="重庆联通",CCTV2HD
 http://27.8.16.109:10000/rtp/225.0.4.132:7980
 #EXTINF:-1 tvg-id="CCTV2SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV2SD.png" group-title="重庆联通",CCTV2SD
 http://27.8.16.109:10000/rtp/225.0.4.2:7980
-#EXTINF:-1 tvg-id="CCTV3" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV3.png" group-title="湖南电信",CCTV3 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.153:9000
-#EXTINF:-1 tvg-id="CCTV3" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV3.png" group-title="湖南电信",CCTV3 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.153:1234
-#EXTINF:-1 tvg-id="CCTV3" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV3.png" group-title="北京联通",CCTV3 [北京联通]
+#EXTINF:-1 tvg-id="CCTV3" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV3.png" group-title="北京联通",CCTV3
 http://221.220.135.189:8168/rtp/239.3.1.172:8001
 #EXTINF:-1 tvg-id="CCTV3HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV3HD.png" group-title="重庆联通",CCTV3HD
 http://27.8.16.109:10000/rtp/225.0.4.142:7980
 #EXTINF:-1 tvg-id="CCTV3SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV3SD.png" group-title="重庆联通",CCTV3SD
 http://27.8.16.109:10000/rtp/225.0.4.138:7980
-#EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png" group-title="湖南电信",CCTV4 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.195:1234
-#EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png" group-title="湖南电信",CCTV4 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.154:1234
-#EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png" group-title="湖南电信",CCTV4 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.154:9000
-#EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png" group-title="北京联通",CCTV4 [北京联通]
+#EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4.png" group-title="北京联通",CCTV4
 http://221.220.135.189:8168/rtp/239.3.1.105:8092
 #EXTINF:-1 tvg-id="CCTV4HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4HD.png" group-title="重庆联通",CCTV4HD
 http://27.8.16.109:10000/rtp/225.0.4.176:7980
-#EXTINF:-1 tvg-id="CCTV4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4K.png" group-title="湖南电信",CCTV4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.64:9000
-#EXTINF:-1 tvg-id="CCTV4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4K.png" group-title="湖南电信",CCTV4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.101:9000
 #EXTINF:-1 tvg-id="CCTV4SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4SD.png" group-title="重庆联通",CCTV4SD
 http://27.8.16.109:10000/rtp/225.0.4.3:7980
-#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="湖南电信",CCTV4欧洲 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.95:1234
-#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="湖南电信",CCTV4欧洲 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.95:9000
-#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="北京联通",CCTV4欧洲 [北京联通]
+#EXTINF:-1 tvg-id="CCTV4欧洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E6%AC%A7%E6%B4%B2.png" group-title="北京联通",CCTV4欧洲
 http://221.220.135.189:8168/rtp/239.3.1.213:4220
-#EXTINF:-1 tvg-id="CCTV4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="湖南电信",CCTV4美洲 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.96:9000
-#EXTINF:-1 tvg-id="CCTV4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="湖南电信",CCTV4美洲 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.96:1234
-#EXTINF:-1 tvg-id="CCTV4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="北京联通",CCTV4美洲 [北京联通]
+#EXTINF:-1 tvg-id="CCTV4美洲" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV4%E7%BE%8E%E6%B4%B2.png" group-title="北京联通",CCTV4美洲
 http://221.220.135.189:8168/rtp/239.3.1.214:4220
-#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="湖南电信",CCTV5 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.155:9000
-#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="湖南电信",CCTV5 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.155:1234
-#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="湖南电信",CCTV5 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.214:9000
-#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="北京联通",CCTV5 [北京联通]
+#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5.png" group-title="北京联通",CCTV5
 http://221.220.135.189:8168/rtp/239.3.1.173:8001
-#EXTINF:-1 tvg-id="CCTV5+" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5%2B.png" group-title="湖南电信",CCTV5+ [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.168:1234
-#EXTINF:-1 tvg-id="CCTV5+" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5%2B.png" group-title="湖南电信",CCTV5+ [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.215:9000
-#EXTINF:-1 tvg-id="CCTV5+" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5%2B.png" group-title="北京联通",CCTV5+ [北京联通]
+#EXTINF:-1 tvg-id="CCTV5+" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5%2B.png" group-title="北京联通",CCTV5+
 http://221.220.135.189:8168/rtp/239.3.1.130:8004
 #EXTINF:-1 tvg-id="CCTV5+HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5%2BHD.png" group-title="重庆联通",CCTV5+HD
 http://27.8.16.109:10000/rtp/225.0.4.73:7980
@@ -199,41 +123,25 @@ http://113.236.51.96:4022/rtp/232.0.0.93:1234
 http://27.8.16.109:10000/rtp/225.0.4.143:7980
 #EXTINF:-1 tvg-id="CCTV5SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV5SD.png" group-title="重庆联通",CCTV5SD
 http://27.8.16.109:10000/rtp/225.0.4.139:7980
-#EXTINF:-1 tvg-id="CCTV6" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6.png" group-title="湖南电信",CCTV6 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.156:9000
-#EXTINF:-1 tvg-id="CCTV6" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6.png" group-title="湖南电信",CCTV6 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.156:1234
-#EXTINF:-1 tvg-id="CCTV6" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6.png" group-title="北京联通",CCTV6 [北京联通]
+#EXTINF:-1 tvg-id="CCTV6" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6.png" group-title="北京联通",CCTV6
 http://221.220.135.189:8168/rtp/239.3.1.174:8001
 #EXTINF:-1 tvg-id="CCTV6HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6HD.png" group-title="重庆联通",CCTV6HD
 http://27.8.16.109:10000/rtp/225.0.4.144:7980
 #EXTINF:-1 tvg-id="CCTV6SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV6SD.png" group-title="重庆联通",CCTV6SD
 http://27.8.16.109:10000/rtp/225.0.4.140:7980
-#EXTINF:-1 tvg-id="CCTV7" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV7.png" group-title="湖南电信",CCTV7 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.157:9000
-#EXTINF:-1 tvg-id="CCTV7" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV7.png" group-title="湖南电信",CCTV7 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.157:1234
-#EXTINF:-1 tvg-id="CCTV7" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV7.png" group-title="北京联通",CCTV7 [北京联通]
+#EXTINF:-1 tvg-id="CCTV7" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV7.png" group-title="北京联通",CCTV7
 http://221.220.135.189:8168/rtp/239.3.1.61:8104
 #EXTINF:-1 tvg-id="CCTV7HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV7HD.png" group-title="重庆联通",CCTV7HD
 http://27.8.16.109:10000/rtp/225.0.4.127:7980
 #EXTINF:-1 tvg-id="CCTV7SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV7SD.png" group-title="重庆联通",CCTV7SD
 http://27.8.16.109:10000/rtp/225.0.4.4:7980
-#EXTINF:-1 tvg-id="CCTV8" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV8.png" group-title="湖南电信",CCTV8 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.158:9000
-#EXTINF:-1 tvg-id="CCTV8" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV8.png" group-title="湖南电信",CCTV8 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.158:1234
-#EXTINF:-1 tvg-id="CCTV8" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV8.png" group-title="北京联通",CCTV8 [北京联通]
+#EXTINF:-1 tvg-id="CCTV8" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV8.png" group-title="北京联通",CCTV8
 http://221.220.135.189:8168/rtp/239.3.1.175:8001
 #EXTINF:-1 tvg-id="CCTV8HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV8HD.png" group-title="重庆联通",CCTV8HD
 http://27.8.16.109:10000/rtp/225.0.4.137:7980
 #EXTINF:-1 tvg-id="CCTV8SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV8SD.png" group-title="重庆联通",CCTV8SD
 http://27.8.16.109:10000/rtp/225.0.4.141:7980
-#EXTINF:-1 tvg-id="CCTV9" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV9.png" group-title="湖南电信",CCTV9 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.159:1234
-#EXTINF:-1 tvg-id="CCTV9" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV9.png" group-title="湖南电信",CCTV9 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.159:9000
-#EXTINF:-1 tvg-id="CCTV9" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV9.png" group-title="北京联通",CCTV9 [北京联通]
+#EXTINF:-1 tvg-id="CCTV9" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV9.png" group-title="北京联通",CCTV9
 http://221.220.135.189:8168/rtp/239.3.1.62:8112
 #EXTINF:-1 tvg-id="CCTV9HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV9HD.png" group-title="重庆联通",CCTV9HD
 http://27.8.16.109:10000/rtp/225.0.4.131:7980
@@ -241,11 +149,7 @@ http://27.8.16.109:10000/rtp/225.0.4.131:7980
 http://27.8.16.109:10000/rtp/225.0.4.5:7980
 #EXTINF:-1 tvg-id="CCTV中视购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CCTV%E4%B8%AD%E8%A7%86%E8%B4%AD%E7%89%A9.png" group-title="辽宁联通",CCTV中视购物
 http://113.236.51.96:4022/rtp/232.0.0.202:1234
-#EXTINF:-1 tvg-id="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1.png" group-title="湖南电信",CETV1 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.192:1234
-#EXTINF:-1 tvg-id="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1.png" group-title="湖南电信",CETV1 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.192:9000
-#EXTINF:-1 tvg-id="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1.png" group-title="北京联通",CETV1 [北京联通]
+#EXTINF:-1 tvg-id="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1.png" group-title="北京联通",CETV1
 http://221.220.135.189:8168/rtp/239.3.1.57:8152
 #EXTINF:-1 tvg-id="CETV1HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1HD.png" group-title="重庆联通",CETV1HD
 http://27.8.16.109:10000/rtp/225.0.4.186:7980
@@ -253,23 +157,13 @@ http://27.8.16.109:10000/rtp/225.0.4.186:7980
 http://221.220.135.189:8168/rtp/239.3.1.54:4120
 #EXTINF:-1 tvg-id="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV2.png" group-title="辽宁联通",CETV2 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.238:1234
-#EXTINF:-1 tvg-id="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4.png" group-title="湖南电信",CETV4 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.254:9000
-#EXTINF:-1 tvg-id="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4.png" group-title="湖南电信",CETV4 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.254:1234
 #EXTINF:-1 tvg-id="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4.png" group-title="北京联通",CETV4 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.56:4120
 #EXTINF:-1 tvg-id="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4.png" group-title="辽宁联通",CETV4 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.239:1234
 #EXTINF:-1 tvg-id="CETV4HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4HD.png" group-title="重庆联通",CETV4HD
 http://27.8.16.109:10000/rtp/225.0.4.182:7980
-#EXTINF:-1 tvg-id="CETV早期教育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV%E6%97%A9%E6%9C%9F%E6%95%99%E8%82%B2.png" group-title="湖南电信",CETV早期教育
-http://118.248.155.235:8889/rtp/239.76.254.202:9000
-#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png" group-title="湖南电信",CGTN [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.66:1234
-#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png" group-title="湖南电信",CGTN [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.66:9000
-#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png" group-title="北京联通",CGTN [北京联通]
+#EXTINF:-1 tvg-id="CGTN" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN.png" group-title="北京联通",CGTN
 http://221.220.135.189:8168/rtp/239.3.1.215:4220
 #EXTINF:-1 tvg-id="CGTN-俄语国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN-%E4%BF%84%E8%AF%AD%E5%9B%BD%E9%99%85.png" group-title="辽宁联通",CGTN-俄语国际
 http://113.236.51.96:4022/rtp/232.0.0.28:1234
@@ -285,52 +179,20 @@ http://113.236.51.96:4022/rtp/232.0.0.6:1234
 http://113.236.51.96:4022/rtp/232.0.0.43:1234
 #EXTINF:-1 tvg-id="CGTNSD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTNSD.png" group-title="重庆联通",CGTNSD
 http://27.8.16.109:10000/rtp/225.0.4.12:7980
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E4%BF%84%E8%AF%AD.png" group-title="湖南电信",CGTN俄语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.86:1234
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E4%BF%84%E8%AF%AD.png" group-title="湖南电信",CGTN俄语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.86:9000
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E4%BF%84%E8%AF%AD.png" group-title="北京联通",CGTN俄语 [北京联通]
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E4%BF%84%E8%AF%AD.png" group-title="北京联通",CGTN俄语
 http://221.220.135.189:8168/rtp/239.3.1.220:4220
-#EXTINF:-1 tvg-id="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E6%B3%95%E8%AF%AD.png" group-title="湖南电信",CGTN法语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.87:1234
-#EXTINF:-1 tvg-id="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E6%B3%95%E8%AF%AD.png" group-title="湖南电信",CGTN法语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.87:9000
-#EXTINF:-1 tvg-id="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E6%B3%95%E8%AF%AD.png" group-title="北京联通",CGTN法语 [北京联通]
+#EXTINF:-1 tvg-id="CGTN法语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E6%B3%95%E8%AF%AD.png" group-title="北京联通",CGTN法语
 http://221.220.135.189:8168/rtp/239.3.1.218:4220
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E7%BA%AA%E5%BD%95.png" group-title="湖南电信",CGTN纪录 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.67:1234
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E7%BA%AA%E5%BD%95.png" group-title="湖南电信",CGTN纪录 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.67:9000
-#EXTINF:-1 tvg-id="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E7%BA%AA%E5%BD%95.png" group-title="北京联通",CGTN纪录 [北京联通]
+#EXTINF:-1 tvg-id="CGTN纪录" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E7%BA%AA%E5%BD%95.png" group-title="北京联通",CGTN纪录
 http://221.220.135.189:8168/rtp/239.3.1.216:4220
-#EXTINF:-1 tvg-id="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E8%A5%BF%E8%AF%AD.png" group-title="湖南电信",CGTN西语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.88:9000
-#EXTINF:-1 tvg-id="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E8%A5%BF%E8%AF%AD.png" group-title="湖南电信",CGTN西语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.88:1234
-#EXTINF:-1 tvg-id="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E8%A5%BF%E8%AF%AD.png" group-title="北京联通",CGTN西语 [北京联通]
+#EXTINF:-1 tvg-id="CGTN西语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E8%A5%BF%E8%AF%AD.png" group-title="北京联通",CGTN西语
 http://221.220.135.189:8168/rtp/239.3.1.217:4220
-#EXTINF:-1 tvg-id="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E9%98%BF%E8%AF%AD.png" group-title="湖南电信",CGTN阿语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.97:9000
-#EXTINF:-1 tvg-id="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E9%98%BF%E8%AF%AD.png" group-title="湖南电信",CGTN阿语 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.97:1234
-#EXTINF:-1 tvg-id="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E9%98%BF%E8%AF%AD.png" group-title="北京联通",CGTN阿语 [北京联通]
+#EXTINF:-1 tvg-id="CGTN阿语" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CGTN%E9%98%BF%E8%AF%AD.png" group-title="北京联通",CGTN阿语
 http://221.220.135.189:8168/rtp/239.3.1.219:4220
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",CHC动作电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.243:9000
-#EXTINF:-1 tvg-id="CHC动作电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",CHC动作电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.243:1234
 #EXTINF:-1 tvg-id="CHC动作电影HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1HD.png" group-title="重庆联通",CHC动作电影HD
 http://27.8.16.109:10000/rtp/225.0.4.229:7980
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="湖南电信",CHC家庭影院 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.241:1234
-#EXTINF:-1 tvg-id="CHC家庭影院" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2.png" group-title="湖南电信",CHC家庭影院 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.241:9000
 #EXTINF:-1 tvg-id="CHC家庭影院HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%AE%B6%E5%BA%AD%E5%BD%B1%E9%99%A2HD.png" group-title="重庆联通",CHC家庭影院HD
 http://27.8.16.109:10000/rtp/225.0.4.228:7980
-#EXTINF:-1 tvg-id="CHC影迷电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",CHC影迷电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.242:1234
-#EXTINF:-1 tvg-id="CHC影迷电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",CHC影迷电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.242:9000
 #EXTINF:-1 tvg-id="CHC影迷电影HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CHC%E5%BD%B1%E8%BF%B7%E7%94%B5%E5%BD%B1HD.png" group-title="重庆联通",CHC影迷电影HD
 http://27.8.16.109:10000/rtp/225.0.4.230:7980
 #EXTINF:-1 tvg-id="IPTV3(轮播)" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV3%28%E8%BD%AE%E6%92%AD%29.png" group-title="辽宁联通",IPTV3(轮播)
@@ -403,40 +265,22 @@ http://221.220.135.189:8168/rtp/239.3.1.82:4120
 http://221.220.135.189:8168/rtp/239.3.1.70:4120
 #EXTINF:-1 tvg-id="IPTV魅力时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/IPTV%E9%AD%85%E5%8A%9B%E6%97%B6%E5%B0%9A.png" group-title="北京联通",IPTV魅力时尚
 http://221.220.135.189:8168/rtp/239.3.1.196:9012
-#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",三沙卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.74:1234
-#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",三沙卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.74:9000
-#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="北京联通",三沙卫视 [北京联通]
+#EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%89%E6%B2%99%E5%8D%AB%E8%A7%86.png" group-title="北京联通",三沙卫视
 http://221.220.135.189:8168/rtp/239.3.1.155:4120
 #EXTINF:-1 tvg-id="上海东方卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%8A%E6%B5%B7%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",上海东方卫视
 http://113.236.51.96:4022/rtp/232.0.0.122:1234
 #EXTINF:-1 tvg-id="上海纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%8A%E6%B5%B7%E7%BA%AA%E5%AE%9E.png" group-title="辽宁联通",上海纪实
 http://113.236.51.96:4022/rtp/232.0.0.132:1234
-#EXTINF:-1 tvg-id="世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="湖南电信",世界地理 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.57:9000
-#EXTINF:-1 tvg-id="世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="辽宁联通",世界地理 [辽宁联通]
+#EXTINF:-1 tvg-id="世界地理" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="辽宁联通",世界地理
 http://113.236.51.96:4022/rtp/232.0.0.63:1234
-#EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",东南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.190:1234
-#EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",东南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.190:9000
-#EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",东南卫视 [北京联通]
+#EXTINF:-1 tvg-id="东南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",东南卫视
 http://221.220.135.189:8168/rtp/239.3.1.156:8148
 #EXTINF:-1 tvg-id="东南卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86HD.png" group-title="重庆联通",东南卫视HD
 http://27.8.16.109:10000/rtp/225.0.4.200:7980
 #EXTINF:-1 tvg-id="东南卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",东南卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.31:7980
-#EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",东方卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.186:1234
-#EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",东方卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.186:9000
-#EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="北京联通",东方卫视 [北京联通]
+#EXTINF:-1 tvg-id="东方卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="北京联通",东方卫视
 http://221.220.135.189:8168/rtp/239.3.1.136:8032
-#EXTINF:-1 tvg-id="东方卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",东方卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.224:9000
-#EXTINF:-1 tvg-id="东方卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",东方卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.226:9000
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",东方卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.119:3006
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",东方卫视4K [重庆联通]
@@ -445,85 +289,33 @@ http://27.8.16.109:10000/rtp/225.0.4.103:7980
 http://27.8.16.109:10000/rtp/225.0.4.80:7980
 #EXTINF:-1 tvg-id="东方卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",东方卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.29:7980
-#EXTINF:-1 tvg-id="东方财经" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%9C%E6%96%B9%E8%B4%A2%E7%BB%8F.png" group-title="湖南电信",东方财经
-http://118.248.155.235:8889/rtp/239.76.254.69:9000
 #EXTINF:-1 tvg-id="中国交通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%80%9A.png" group-title="北京联通",中国交通
 http://221.220.135.189:8168/rtp/239.3.1.188:8001
 #EXTINF:-1 tvg-id="中国交通HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%9B%BD%E4%BA%A4%E9%80%9AHD.png" group-title="重庆联通",中国交通HD
 http://27.8.16.109:10000/rtp/225.0.4.125:7980
-#EXTINF:-1 tvg-id="中国天气" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="湖南电信",中国天气 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.61:9000
-#EXTINF:-1 tvg-id="中国天气" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%9B%BD%E5%A4%A9%E6%B0%94.png" group-title="湖南电信",中国天气 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.61:1234
 #EXTINF:-1 tvg-id="中国教育1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%9B%BD%E6%95%99%E8%82%B21.png" group-title="辽宁联通",中国教育1
 http://113.236.51.96:4022/rtp/232.0.0.212:1234
 #EXTINF:-1 tvg-id="中学生HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%AD%E5%AD%A6%E7%94%9FHD.png" group-title="重庆联通",中学生HD
 http://27.8.16.109:10000/rtp/225.0.4.184:7980
-#EXTINF:-1 tvg-id="临武综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%B4%E6%AD%A6%E7%BB%BC%E5%90%88.png" group-title="湖南电信",临武综合 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.66:1234
-#EXTINF:-1 tvg-id="临武综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B8%B4%E6%AD%A6%E7%BB%BC%E5%90%88.png" group-title="湖南电信",临武综合 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.69:9000
-#EXTINF:-1 tvg-id="乐游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B9%90%E6%B8%B8.png" group-title="湖南电信",乐游 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.68:9000
-#EXTINF:-1 tvg-id="乐游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B9%90%E6%B8%B8.png" group-title="辽宁联通",乐游 [辽宁联通]
+#EXTINF:-1 tvg-id="乐游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%B9%90%E6%B8%B8.png" group-title="辽宁联通",乐游
 http://113.236.51.96:4022/rtp/232.0.0.108:1234
-#EXTINF:-1 tvg-id="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",云南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.60:9000
 #EXTINF:-1 tvg-id="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",云南卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.26:8108
 #EXTINF:-1 tvg-id="云南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",云南卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.40:1234
 #EXTINF:-1 tvg-id="云南卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",云南卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.21:7980
-#EXTINF:-1 tvg-id="优乐购" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BC%98%E4%B9%90%E8%B4%AD.png" group-title="湖南电信",优乐购
-http://118.248.155.235:8889/rtp/239.76.253.112:9000
 #EXTINF:-1 tvg-id="优优宝贝HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BC%98%E4%BC%98%E5%AE%9D%E8%B4%9DHD.png" group-title="重庆联通",优优宝贝HD
 http://27.8.16.109:10000/rtp/225.0.4.126:7980
 #EXTINF:-1 tvg-id="优漫卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BC%98%E6%BC%AB%E5%8D%A1%E9%80%9A.png" group-title="辽宁联通",优漫卡通
 http://113.236.51.96:4022/rtp/232.0.0.159:1234
-#EXTINF:-1 tvg-id="优购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BC%98%E8%B4%AD%E7%89%A9.png" group-title="湖南电信",优购物
-http://118.248.155.235:8889/rtp/239.76.254.63:9000
-#EXTINF:-1 tvg-id="信源检修" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE.png" group-title="湖南电信",信源检修 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.118:9000
-#EXTINF:-1 tvg-id="信源检修" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE.png" group-title="湖南电信",信源检修 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.119:9000
-#EXTINF:-1 tvg-id="信源检修" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE.png" group-title="湖南电信",信源检修 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.120:9000
-#EXTINF:-1 tvg-id="信源检修" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE.png" group-title="湖南电信",信源检修 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.121:9000
-#EXTINF:-1 tvg-id="信源检修" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE.png" group-title="湖南电信",信源检修 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.122:9000
-#EXTINF:-1 tvg-id="信源检修4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE4K.png" group-title="湖南电信",信源检修4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.2:9000
-#EXTINF:-1 tvg-id="信源检修4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE4K.png" group-title="湖南电信",信源检修4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.3:9000
-#EXTINF:-1 tvg-id="信源检修4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE4K.png" group-title="湖南电信",信源检修4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.4:9000
-#EXTINF:-1 tvg-id="信源检修4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E4%BF%AE4K.png" group-title="湖南电信",信源检修4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.77:9000
-#EXTINF:-1 tvg-id="信源检测" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E6%B5%8B.png" group-title="湖南电信",信源检测 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.185:1234
-#EXTINF:-1 tvg-id="信源检测" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E6%B5%8B.png" group-title="湖南电信",信源检测 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.212:1234
-#EXTINF:-1 tvg-id="信源检测" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E6%B5%8B.png" group-title="湖南电信",信源检测 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.227:1234
-#EXTINF:-1 tvg-id="信源检测" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E6%B5%8B.png" group-title="湖南电信",信源检测 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.228:1234
-#EXTINF:-1 tvg-id="信源检测" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E4%BF%A1%E6%BA%90%E6%A3%80%E6%B5%8B.png" group-title="湖南电信",信源检测 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.229:1234
 #EXTINF:-1 tvg-id="光影(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%89%E5%BD%B1%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",光影(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.162:7980
 #EXTINF:-1 tvg-id="党员教育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%9A%E5%91%98%E6%95%99%E8%82%B2.png" group-title="辽宁联通",党员教育
 http://113.236.51.96:4022/rtp/232.0.0.129:1234
-#EXTINF:-1 tvg-id="兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="湖南电信",兵器科技 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.59:9000
-#EXTINF:-1 tvg-id="兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="辽宁联通",兵器科技 [辽宁联通]
+#EXTINF:-1 tvg-id="兵器科技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png" group-title="辽宁联通",兵器科技
 http://113.236.51.96:4022/rtp/232.0.0.58:1234
-#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",兵团卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.232:9000
-#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",兵团卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.232:1234
-#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",兵团卫视 [辽宁联通]
+#EXTINF:-1 tvg-id="兵团卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",兵团卫视
 http://113.236.51.96:4022/rtp/232.0.0.67:1234
 #EXTINF:-1 tvg-id="兵团卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86HD.png" group-title="重庆联通",兵团卫视HD
 http://27.8.16.109:10000/rtp/225.0.4.72:7980
@@ -537,19 +329,9 @@ http://27.8.16.109:10000/rtp/225.0.4.38:7980
 http://27.8.16.109:10000/rtp/225.0.4.154:7980
 #EXTINF:-1 tvg-id="军旅剧场(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%86%9B%E6%97%85%E5%89%A7%E5%9C%BA%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",军旅剧场(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.146:7980
-#EXTINF:-1 tvg-id="凤凰中文" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="湖南电信",凤凰中文 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.135:9000
-#EXTINF:-1 tvg-id="凤凰中文" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%87%A4%E5%87%B0%E4%B8%AD%E6%96%87.png" group-title="湖南电信",凤凰中文 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.134:1234
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="湖南电信",凤凰资讯 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.135:1234
-#EXTINF:-1 tvg-id="凤凰资讯" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%87%A4%E5%87%B0%E8%B5%84%E8%AE%AF.png" group-title="湖南电信",凤凰资讯 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.134:9000
 #EXTINF:-1 tvg-id="动作影院(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8A%A8%E4%BD%9C%E5%BD%B1%E9%99%A2%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",动作影院(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.170:7980
-#EXTINF:-1 tvg-id="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="湖南电信",动漫秀场 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.70:9000
-#EXTINF:-1 tvg-id="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="辽宁联通",动漫秀场 [辽宁联通]
+#EXTINF:-1 tvg-id="动漫秀场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BA.png" group-title="辽宁联通",动漫秀场
 http://113.236.51.96:4022/rtp/232.0.0.128:1234
 #EXTINF:-1 tvg-id="动漫秀场HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8A%A8%E6%BC%AB%E7%A7%80%E5%9C%BAHD.png" group-title="重庆联通",动漫秀场HD
 http://27.8.16.109:10000/rtp/225.0.4.236:7980
@@ -561,24 +343,16 @@ http://113.236.51.96:4022/rtp/232.0.0.155:1234
 http://221.220.135.189:8168/rtp/239.3.1.243:8000
 #EXTINF:-1 tvg-id="北京冬奥纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%86%AC%E5%A5%A5%E7%BA%AA%E5%AE%9E.png" group-title="辽宁联通",北京冬奥纪实
 http://113.236.51.96:4022/rtp/232.0.0.162:1234
-#EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",北京卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.184:1234
-#EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",北京卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.184:9000
 #EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="北京联通",北京卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.241:8000
 #EXTINF:-1 tvg-id="北京卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",北京卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.117:1234
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",北京卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.150:9000
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",北京卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.150:1234
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",北京卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.246:1234
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",北京卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.140:8001
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",北京卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.139:8001
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",北京卫视4K [重庆联通]
+http://27.8.16.109:10000/rtp/225.0.4.122:7980
 #EXTINF:-1 tvg-id="北京卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86HD.png" group-title="重庆联通",北京卫视HD
 http://27.8.16.109:10000/rtp/225.0.4.78:7980
 #EXTINF:-1 tvg-id="北京卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",北京卫视SD
@@ -601,9 +375,7 @@ http://221.220.135.189:8168/rtp/239.3.1.159:8000
 http://221.220.135.189:8168/rtp/239.3.1.163:8001
 #EXTINF:-1 tvg-id="北京生活" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E7%94%9F%E6%B4%BB.png" group-title="北京联通",北京生活
 http://221.220.135.189:8168/rtp/239.3.1.117:8000
-#EXTINF:-1 tvg-id="北京纪实科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="湖南电信",北京纪实科教 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.65:9000
-#EXTINF:-1 tvg-id="北京纪实科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="北京联通",北京纪实科教 [北京联通]
+#EXTINF:-1 tvg-id="北京纪实科教" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E7%BA%AA%E5%AE%9E%E7%A7%91%E6%95%99.png" group-title="北京联通",北京纪实科教
 http://221.220.135.189:8168/rtp/239.3.1.115:8000
 #EXTINF:-1 tvg-id="北京财经" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E8%B4%A2%E7%BB%8F.png" group-title="北京联通",北京财经
 http://221.220.135.189:8168/rtp/239.3.1.116:8000
@@ -611,16 +383,12 @@ http://221.220.135.189:8168/rtp/239.3.1.116:8000
 http://221.220.135.189:8168/rtp/239.3.1.221:8001
 #EXTINF:-1 tvg-id="北京门头沟" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8C%97%E4%BA%AC%E9%97%A8%E5%A4%B4%E6%B2%9F.png" group-title="北京联通",北京门头沟
 http://221.220.135.189:8168/rtp/239.3.1.59:8001
-#EXTINF:-1 tvg-id="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="湖南电信",卡酷少儿 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.81:9000
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="北京联通",卡酷少儿 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.189:8000
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="辽宁联通",卡酷少儿 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.57:1234
 #EXTINF:-1 tvg-id="卡酷少儿SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BFSD.png" group-title="重庆联通",卡酷少儿SD
 http://27.8.16.109:10000/rtp/225.0.4.45:7980
-#EXTINF:-1 tvg-id="卫生健康" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png" group-title="湖南电信",卫生健康
-http://118.248.155.235:8889/rtp/239.76.246.247:1234
 #EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="北京联通",厦门卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.143:4120
 #EXTINF:-1 tvg-id="厦门卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",厦门卫视 [辽宁联通]
@@ -629,10 +397,6 @@ http://113.236.51.96:4022/rtp/232.0.0.160:1234
 http://27.8.16.109:10000/rtp/225.0.4.147:7980
 #EXTINF:-1 tvg-id="台球(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%8F%B0%E7%90%83%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",台球(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.163:7980
-#EXTINF:-1 tvg-id="吉林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",吉林卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.201:9000
-#EXTINF:-1 tvg-id="吉林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",吉林卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.201:1234
 #EXTINF:-1 tvg-id="吉林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",吉林卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.240:8172
 #EXTINF:-1 tvg-id="吉林卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",吉林卫视 [辽宁联通]
@@ -649,18 +413,10 @@ http://221.220.135.189:8168/rtp/239.3.1.147:9268
 http://113.236.51.96:4022/rtp/232.0.0.157:1234
 #EXTINF:-1 tvg-id="嘉佳卡通SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9ASD.png" group-title="重庆联通",嘉佳卡通SD
 http://27.8.16.109:10000/rtp/225.0.4.221:7980
-#EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",四川卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.91:9000
-#EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",四川卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.91:1234
 #EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="北京联通",四川卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.29:8288
 #EXTINF:-1 tvg-id="四川卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",四川卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.185:1234
-#EXTINF:-1 tvg-id="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",四川卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.234:9000
-#EXTINF:-1 tvg-id="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",四川卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.232:9000
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",四川卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.131:3001
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",四川卫视4K [重庆联通]
@@ -669,10 +425,6 @@ http://27.8.16.109:10000/rtp/225.0.4.108:7980
 http://27.8.16.109:10000/rtp/225.0.4.204:7980
 #EXTINF:-1 tvg-id="四川卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",四川卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.24:7980
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="湖南电信",四海钓鱼 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.4:1234
-#EXTINF:-1 tvg-id="四海钓鱼" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9B%9B%E6%B5%B7%E9%92%93%E9%B1%BC.png" group-title="湖南电信",四海钓鱼 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.4:9000
 #EXTINF:-1 tvg-id="地理" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9C%B0%E7%90%86.png" group-title="辽宁联通",地理
 http://113.236.51.96:4022/rtp/232.0.0.197:1234
 #EXTINF:-1 tvg-id="地理(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%9C%B0%E7%90%86%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",地理(轮播频道)HD
@@ -681,14 +433,6 @@ http://27.8.16.109:10000/rtp/225.0.4.149:7980
 http://27.8.16.109:10000/rtp/225.0.4.145:7980
 #EXTINF:-1 tvg-id="大洼综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A7%E6%B4%BC%E7%BB%BC%E5%90%88.png" group-title="辽宁联通",大洼综合
 http://113.236.51.96:4022/rtp/232.0.0.146:1234
-#EXTINF:-1 tvg-id="天元围棋" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A9%E5%85%83%E5%9B%B4%E6%A3%8B.png" group-title="湖南电信",天元围棋 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.2:1234
-#EXTINF:-1 tvg-id="天元围棋" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A9%E5%85%83%E5%9B%B4%E6%A3%8B.png" group-title="湖南电信",天元围棋 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.2:9000
-#EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",天津卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.185:9000
-#EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",天津卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.185:1234
 #EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="北京联通",天津卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.141:1234
 #EXTINF:-1 tvg-id="天津卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",天津卫视 [辽宁联通]
@@ -699,13 +443,9 @@ http://27.8.16.109:10000/rtp/225.0.4.82:7980
 http://27.8.16.109:10000/rtp/225.0.4.18:7980
 #EXTINF:-1 tvg-id="央广购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E5%B9%BF%E8%B4%AD%E7%89%A9.png" group-title="辽宁联通",央广购物
 http://113.236.51.96:4022/rtp/232.0.0.240:1234
-#EXTINF:-1 tvg-id="央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="湖南电信",央视台球 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.58:9000
-#EXTINF:-1 tvg-id="央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="辽宁联通",央视台球 [辽宁联通]
+#EXTINF:-1 tvg-id="央视台球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png" group-title="辽宁联通",央视台球
 http://113.236.51.96:4022/rtp/232.0.0.60:1234
-#EXTINF:-1 tvg-id="央视文化精品" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="湖南电信",央视文化精品 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.56:9000
-#EXTINF:-1 tvg-id="央视文化精品" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="辽宁联通",央视文化精品 [辽宁联通]
+#EXTINF:-1 tvg-id="央视文化精品" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png" group-title="辽宁联通",央视文化精品
 http://113.236.51.96:4022/rtp/232.0.0.56:1234
 #EXTINF:-1 tvg-id="央视网CCTV10" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E7%BD%91CCTV10.png" group-title="北京联通",央视网CCTV10
 http://221.220.135.189:8168/rtp/239.3.1.86:4120
@@ -715,26 +455,16 @@ http://221.220.135.189:8168/rtp/239.3.1.193:8012
 http://221.220.135.189:8168/rtp/239.3.1.89:4120
 #EXTINF:-1 tvg-id="央视网CCTV8" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A4%AE%E8%A7%86%E7%BD%91CCTV8.png" group-title="北京联通",央视网CCTV8
 http://221.220.135.189:8168/rtp/239.3.1.85:4120
-#EXTINF:-1 tvg-id="女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="湖南电信",女性时尚 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.55:9000
-#EXTINF:-1 tvg-id="女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="辽宁联通",女性时尚 [辽宁联通]
+#EXTINF:-1 tvg-id="女性时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="辽宁联通",女性时尚
 http://113.236.51.96:4022/rtp/232.0.0.51:1234
 #EXTINF:-1 tvg-id="好学生(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%A5%BD%E5%AD%A6%E7%94%9F%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",好学生(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.159:7980
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",宁夏卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.107:9000
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",宁夏卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.107:1234
-#EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",宁夏卫视 [辽宁联通]
+#EXTINF:-1 tvg-id="宁夏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",宁夏卫视
 http://113.236.51.96:4022/rtp/232.0.0.34:1234
 #EXTINF:-1 tvg-id="宁夏卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",宁夏卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.41:7980
 #EXTINF:-1 tvg-id="安多藏语综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%89%E5%A4%9A%E8%97%8F%E8%AF%AD%E7%BB%BC%E5%90%88.png" group-title="辽宁联通",安多藏语综合
 http://113.236.51.96:4022/rtp/232.0.0.105:1234
-#EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",安徽卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.196:1234
-#EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",安徽卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.196:9000
 #EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="北京联通",安徽卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.211:8064
 #EXTINF:-1 tvg-id="安徽卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",安徽卫视 [辽宁联通]
@@ -749,18 +479,10 @@ http://27.8.16.109:10000/rtp/225.0.4.171:7980
 http://113.236.51.96:4022/rtp/232.0.0.19:1234
 #EXTINF:-1 tvg-id="家有购物" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%AE%B6%E6%9C%89%E8%B4%AD%E7%89%A9.png" group-title="辽宁联通",家有购物
 http://113.236.51.96:4022/rtp/232.0.0.225:1234
-#EXTINF:-1 tvg-id="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",山东卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.195:9000
-#EXTINF:-1 tvg-id="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",山东卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.195:1234
 #EXTINF:-1 tvg-id="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="北京联通",山东卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.209:8052
 #EXTINF:-1 tvg-id="山东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",山东卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.131:1234
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",山东卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.228:9000
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",山东卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.230:9000
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",山东卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.144:3005
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",山东卫视4K [重庆联通]
@@ -781,18 +503,10 @@ http://221.220.135.189:8168/rtp/239.3.1.42:8172
 http://113.236.51.96:4022/rtp/232.0.0.86:1234
 #EXTINF:-1 tvg-id="山西卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",山西卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.37:7980
-#EXTINF:-1 tvg-id="常德综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B8%B8%E5%BE%B7%E7%BB%BC%E5%90%88.png" group-title="湖南电信",常德综合
-http://118.248.155.235:8889/rtp/239.76.248.10:1234
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",广东卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.189:9000
-#EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",广东卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.189:1234
 #EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="北京联通",广东卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.142:8048
 #EXTINF:-1 tvg-id="广东卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",广东卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.130:1234
-#EXTINF:-1 tvg-id="广东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",广东卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.138:9000
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",广东卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.203:2000
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",广东卫视4K [重庆联通]
@@ -801,8 +515,6 @@ http://27.8.16.109:10000/rtp/225.0.4.102:7980
 http://27.8.16.109:10000/rtp/225.0.4.84:7980
 #EXTINF:-1 tvg-id="广东卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",广东卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.33:7980
-#EXTINF:-1 tvg-id="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",广西卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.54:9000
 #EXTINF:-1 tvg-id="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="北京联通",广西卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.39:8300
 #EXTINF:-1 tvg-id="广西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",广西卫视 [辽宁联通]
@@ -813,35 +525,11 @@ http://27.8.16.109:10000/rtp/225.0.4.34:7980
 http://113.236.51.96:4022/rtp/232.0.0.109:1234
 #EXTINF:-1 tvg-id="延边卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BB%B6%E8%BE%B9%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",延边卫视
 http://113.236.51.96:4022/rtp/232.0.0.161:1234
-#EXTINF:-1 tvg-id="张家界公共" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%85%AC%E5%85%B1.png" group-title="湖南电信",张家界公共 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.235:1234
-#EXTINF:-1 tvg-id="张家界公共" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%85%AC%E5%85%B1.png" group-title="湖南电信",张家界公共 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.235:9000
-#EXTINF:-1 tvg-id="张家界综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BC%A0%E5%AE%B6%E7%95%8C%E7%BB%BC%E5%90%88.png" group-title="湖南电信",张家界综合
-http://118.248.155.235:8889/rtp/239.76.252.234:9000
-#EXTINF:-1 tvg-id="待确认" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BE%85%E7%A1%AE%E8%AE%A4.png" group-title="湖南电信",待确认
-http://118.248.155.235:8889/rtp/239.76.245.234:1234
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="湖南电信",快乐垂钓 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.5:1234
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="湖南电信",快乐垂钓 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.127:1234
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="湖南电信",快乐垂钓 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.127:9000
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="湖南电信",快乐垂钓 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.5:9000
-#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="北京联通",快乐垂钓 [北京联通]
+#EXTINF:-1 tvg-id="快乐垂钓" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93.png" group-title="北京联通",快乐垂钓
 http://221.220.135.189:8168/rtp/239.3.1.164:8001
 #EXTINF:-1 tvg-id="快乐垂钓HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E5%9E%82%E9%92%93HD.png" group-title="重庆联通",快乐垂钓HD
 http://27.8.16.109:10000/rtp/225.0.4.213:7980
-#EXTINF:-1 tvg-id="快乐购" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E8%B4%AD.png" group-title="湖南电信",快乐购 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.125:9000
-#EXTINF:-1 tvg-id="快乐购" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E8%B4%AD.png" group-title="湖南电信",快乐购 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.125:1234
-#EXTINF:-1 tvg-id="快乐购" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E5%BF%AB%E4%B9%90%E8%B4%AD.png" group-title="湖南电信",快乐购 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.112:1234
-#EXTINF:-1 tvg-id="怀旧剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="湖南电信",怀旧剧场 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.53:9000
-#EXTINF:-1 tvg-id="怀旧剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",怀旧剧场 [辽宁联通]
+#EXTINF:-1 tvg-id="怀旧剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",怀旧剧场
 http://113.236.51.96:4022/rtp/232.0.0.38:1234
 #EXTINF:-1 tvg-id="怀旧电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%80%80%E6%97%A7%E7%94%B5%E5%BD%B1.png" group-title="辽宁联通",怀旧电影
 http://113.236.51.96:4022/rtp/232.0.0.48:1234
@@ -849,74 +537,34 @@ http://113.236.51.96:4022/rtp/232.0.0.48:1234
 http://113.236.51.96:4022/rtp/232.0.0.145:1234
 #EXTINF:-1 tvg-id="抚顺综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%8A%9A%E9%A1%BA%E7%BB%BC%E5%90%88.png" group-title="辽宁联通",抚顺综合
 http://113.236.51.96:4022/rtp/232.0.0.143:1234
-#EXTINF:-1 tvg-id="文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="湖南电信",文物宝库 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.180:9000
-#EXTINF:-1 tvg-id="文物宝库" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="湖南电信",文物宝库 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.180:1234
 #EXTINF:-1 tvg-id="新动漫" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E5%8A%A8%E6%BC%AB.png" group-title="辽宁联通",新动漫
 http://113.236.51.96:4022/rtp/232.0.0.65:1234
-#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",新疆卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.109:9000
-#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",新疆卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.109:1234
-#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",新疆卫视 [辽宁联通]
+#EXTINF:-1 tvg-id="新疆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",新疆卫视
 http://113.236.51.96:4022/rtp/232.0.0.18:1234
 #EXTINF:-1 tvg-id="新疆卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86HD.png" group-title="重庆联通",新疆卫视HD
 http://27.8.16.109:10000/rtp/225.0.4.60:7980
 #EXTINF:-1 tvg-id="新疆卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",新疆卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.43:7980
-#EXTINF:-1 tvg-id="旅游卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",旅游卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.203:9000
-#EXTINF:-1 tvg-id="旅游卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86.png" group-title="北京联通",旅游卫视 [北京联通]
+#EXTINF:-1 tvg-id="旅游卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86.png" group-title="北京联通",旅游卫视
 http://221.220.135.189:8168/rtp/239.3.1.45:8304
 #EXTINF:-1 tvg-id="旅游卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",旅游卫视SD [重庆联通]
 http://27.8.16.109:10000/rtp/225.0.4.40:7980
 #EXTINF:-1 tvg-id="旅游卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%97%85%E6%B8%B8%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",旅游卫视SD [重庆联通]
 http://27.8.16.109:10000/rtp/225.0.4.216:7980
-#EXTINF:-1 tvg-id="无信号" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%97%A0%E4%BF%A1%E5%8F%B7.png" group-title="湖南电信",无信号
-http://118.248.155.235:8889/rtp/239.76.245.136:1234
 #EXTINF:-1 tvg-id="星影(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%98%9F%E5%BD%B1%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",星影(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.172:7980
-#EXTINF:-1 tvg-id="桂东融媒" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%A1%82%E4%B8%9C%E8%9E%8D%E5%AA%92.png" group-title="湖南电信",桂东融媒 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.231:9000
-#EXTINF:-1 tvg-id="桂东融媒" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%A1%82%E4%B8%9C%E8%9E%8D%E5%AA%92.png" group-title="湖南电信",桂东融媒 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.231:1234
-#EXTINF:-1 tvg-id="梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="湖南电信",梨园频道 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.179:1234
-#EXTINF:-1 tvg-id="梨园频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%A2%A8%E5%9B%AD%E9%A2%91%E9%81%93.png" group-title="湖南电信",梨园频道 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.179:9000
-#EXTINF:-1 tvg-id="欢笑剧场4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BA4K.png" group-title="湖南电信",欢笑剧场4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.66:9000
-#EXTINF:-1 tvg-id="欢笑剧场4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BA4K.png" group-title="湖南电信",欢笑剧场4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.43:9000
-#EXTINF:-1 tvg-id="欢笑剧场4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BA4K.png" group-title="湖南电信",欢笑剧场4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.43:1234
 #EXTINF:-1 tvg-id="欢笑剧场HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AC%A2%E7%AC%91%E5%89%A7%E5%9C%BAHD.png" group-title="重庆联通",欢笑剧场HD
 http://27.8.16.109:10000/rtp/225.0.4.234:7980
 #EXTINF:-1 tvg-id="武侠剧场(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AD%A6%E4%BE%A0%E5%89%A7%E5%9C%BA%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",武侠剧场(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.168:7980
 #EXTINF:-1 tvg-id="武术(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AD%A6%E6%9C%AF%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",武术(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.165:7980
-#EXTINF:-1 tvg-id="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="湖南电信",武术世界 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.181:1234
-#EXTINF:-1 tvg-id="武术世界" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%AD%A6%E6%9C%AF%E4%B8%96%E7%95%8C.png" group-title="湖南电信",武术世界 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.181:9000
-#EXTINF:-1 tvg-id="永州新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B0%B8%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="湖南电信",永州新闻综合
-http://118.248.155.235:8889/rtp/239.76.248.23:1234
 #EXTINF:-1 tvg-id="求索记录HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%82%E7%B4%A2%E8%AE%B0%E5%BD%95HD.png" group-title="重庆联通",求索记录HD
 http://27.8.16.109:10000/rtp/225.0.4.232:7980
-#EXTINF:-1 tvg-id="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",江苏卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.181:9000
-#EXTINF:-1 tvg-id="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",江苏卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.181:1234
 #EXTINF:-1 tvg-id="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="北京联通",江苏卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.135:8028
 #EXTINF:-1 tvg-id="江苏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",江苏卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.116:1234
-#EXTINF:-1 tvg-id="江苏卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",江苏卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.216:9000
-#EXTINF:-1 tvg-id="江苏卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",江苏卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.218:9000
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",江苏卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.113:3003
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",江苏卫视4K [重庆联通]
@@ -925,10 +573,6 @@ http://27.8.16.109:10000/rtp/225.0.4.104:7980
 http://27.8.16.109:10000/rtp/225.0.4.79:7980
 #EXTINF:-1 tvg-id="江苏卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",江苏卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.15:7980
-#EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",江西卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.225:9000
-#EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",江西卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.225:1234
 #EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="北京联通",江西卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.123:8164
 #EXTINF:-1 tvg-id="江西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",江西卫视 [辽宁联通]
@@ -939,10 +583,6 @@ http://27.8.16.109:10000/rtp/225.0.4.203:7980
 http://27.8.16.109:10000/rtp/225.0.4.25:7980
 #EXTINF:-1 tvg-id="沈阳新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%88%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="辽宁联通",沈阳新闻综合
 http://113.236.51.96:4022/rtp/232.0.0.206:1234
-#EXTINF:-1 tvg-id="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",河北卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.199:1234
-#EXTINF:-1 tvg-id="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",河北卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.199:9000
 #EXTINF:-1 tvg-id="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",河北卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.148:8072
 #EXTINF:-1 tvg-id="河北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",河北卫视 [辽宁联通]
@@ -951,12 +591,6 @@ http://113.236.51.96:4022/rtp/232.0.0.49:1234
 http://27.8.16.109:10000/rtp/225.0.4.174:7980
 #EXTINF:-1 tvg-id="河北卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",河北卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.32:7980
-#EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",河南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.202:9000
-#EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",河南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.202:1234
-#EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",河南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.203:1234
 #EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",河南卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.50:8184
 #EXTINF:-1 tvg-id="河南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",河南卫视 [辽宁联通]
@@ -965,24 +599,14 @@ http://113.236.51.96:4022/rtp/232.0.0.80:1234
 http://27.8.16.109:10000/rtp/225.0.4.124:7980
 #EXTINF:-1 tvg-id="河南卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",河南卫视SD [重庆联通]
 http://27.8.16.109:10000/rtp/225.0.4.22:7980
-#EXTINF:-1 tvg-id="法治天地" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B3%95%E6%B2%BB%E5%A4%A9%E5%9C%B0.png" group-title="湖南电信",法治天地 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.67:9000
-#EXTINF:-1 tvg-id="法治天地" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B3%95%E6%B2%BB%E5%A4%A9%E5%9C%B0.png" group-title="辽宁联通",法治天地 [辽宁联通]
+#EXTINF:-1 tvg-id="法治天地" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B3%95%E6%B2%BB%E5%A4%A9%E5%9C%B0.png" group-title="辽宁联通",法治天地
 http://113.236.51.96:4022/rtp/232.0.0.134:1234
 #EXTINF:-1 tvg-id="法治天地HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B3%95%E6%B2%BB%E5%A4%A9%E5%9C%B0HD.png" group-title="重庆联通",法治天地HD
 http://27.8.16.109:10000/rtp/225.0.4.240:7980
-#EXTINF:-1 tvg-id="浙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",浙江卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.182:1234
-#EXTINF:-1 tvg-id="浙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",浙江卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.182:9000
 #EXTINF:-1 tvg-id="浙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="北京联通",浙江卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.137:8036
 #EXTINF:-1 tvg-id="浙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",浙江卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.123:1234
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",浙江卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.222:9000
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",浙江卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.220:9000
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",浙江卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.114:3004
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",浙江卫视4K [重庆联通]
@@ -1001,16 +625,10 @@ http://221.220.135.189:8168/rtp/239.3.1.95:8001
 http://221.220.135.189:8168/rtp/239.3.1.100:8001
 #EXTINF:-1 tvg-id="淘电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%98%E7%94%B5%E5%BD%B1.png" group-title="北京联通",淘电影
 http://221.220.135.189:8168/rtp/239.3.1.250:8001
-#EXTINF:-1 tvg-id="深圳卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",深圳卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.188:1234
-#EXTINF:-1 tvg-id="深圳卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",深圳卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.188:9000
 #EXTINF:-1 tvg-id="深圳卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="北京联通",深圳卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.134:8020
 #EXTINF:-1 tvg-id="深圳卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",深圳卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.110:1234
-#EXTINF:-1 tvg-id="深圳卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",深圳卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.137:9000
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",深圳卫视4K [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.202:2000
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",深圳卫视4K [重庆联通]
@@ -1021,16 +639,10 @@ http://27.8.16.109:10000/rtp/225.0.4.202:7980
 http://27.8.16.109:10000/rtp/225.0.4.27:7980
 #EXTINF:-1 tvg-id="游戏竞技" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B8%B8%E6%88%8F%E7%AB%9E%E6%8A%80.png" group-title="辽宁联通",游戏竞技
 http://113.236.51.96:4022/rtp/232.0.0.112:1234
-#EXTINF:-1 tvg-id="游戏风云" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png" group-title="湖南电信",游戏风云 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.71:9000
-#EXTINF:-1 tvg-id="游戏风云" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png" group-title="辽宁联通",游戏风云 [辽宁联通]
+#EXTINF:-1 tvg-id="游戏风云" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png" group-title="辽宁联通",游戏风云
 http://113.236.51.96:4022/rtp/232.0.0.127:1234
 #EXTINF:-1 tvg-id="游戏风云HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91HD.png" group-title="重庆联通",游戏风云HD
 http://27.8.16.109:10000/rtp/225.0.4.237:7980
-#EXTINF:-1 tvg-id="湖北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",湖北卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.193:1234
-#EXTINF:-1 tvg-id="湖北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",湖北卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.193:9000
 #EXTINF:-1 tvg-id="湖北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",湖北卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.138:8044
 #EXTINF:-1 tvg-id="湖北卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",湖北卫视 [辽宁联通]
@@ -1039,110 +651,18 @@ http://113.236.51.96:4022/rtp/232.0.0.124:1234
 http://27.8.16.109:10000/rtp/225.0.4.217:7980
 #EXTINF:-1 tvg-id="湖北卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",湖北卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.28:7980
-#EXTINF:-1 tvg-id="湖南IPTV宣传" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97IPTV%E5%AE%A3%E4%BC%A0.png" group-title="湖南电信",湖南IPTV宣传
-http://118.248.155.235:8889/rtp/239.76.245.151:1234
-#EXTINF:-1 tvg-id="湖南IPTV电信新电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97IPTV%E7%94%B5%E4%BF%A1%E6%96%B0%E7%94%B5%E8%A7%86.png" group-title="湖南电信",湖南IPTV电信新电视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.152:1234
-#EXTINF:-1 tvg-id="湖南IPTV电信新电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97IPTV%E7%94%B5%E4%BF%A1%E6%96%B0%E7%94%B5%E8%A7%86.png" group-title="湖南电信",湖南IPTV电信新电视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.153:1234
-#EXTINF:-1 tvg-id="湖南IPTV电信新电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97IPTV%E7%94%B5%E4%BF%A1%E6%96%B0%E7%94%B5%E8%A7%86.png" group-title="湖南电信",湖南IPTV电信新电视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.154:1234
-#EXTINF:-1 tvg-id="湖南九画面" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E4%B9%9D%E7%94%BB%E9%9D%A2.png" group-title="湖南电信",湖南九画面 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.131:9000
-#EXTINF:-1 tvg-id="湖南九画面" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E4%B9%9D%E7%94%BB%E9%9D%A2.png" group-title="湖南电信",湖南九画面 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.131:1234
-#EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",湖南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.115:1234
-#EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",湖南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.101:1234
-#EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",湖南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.115:9000
-#EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",湖南卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.101:9000
 #EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="北京联通",湖南卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.132:8012
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",湖南卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.214:9000
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",湖南卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.100:9000
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",湖南卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.224:9000
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",湖南卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.100:1234
-#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="湖南电信",湖南卫视4K [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.136:9000
+#EXTINF:-1 tvg-id="湖南卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",湖南卫视 [辽宁联通]
+http://113.236.51.96:4022/rtp/232.0.0.115:1234
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="北京联通",湖南卫视4K [北京联通]
+http://221.220.135.189:8168/rtp/239.3.1.112:3002
+#EXTINF:-1 tvg-id="湖南卫视4K" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png" group-title="重庆联通",湖南卫视4K [重庆联通]
+http://27.8.16.109:10000/rtp/225.0.4.107:7980
 #EXTINF:-1 tvg-id="湖南卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86HD.png" group-title="重庆联通",湖南卫视HD
 http://27.8.16.109:10000/rtp/225.0.4.75:7980
 #EXTINF:-1 tvg-id="湖南卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",湖南卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.13:7980
-#EXTINF:-1 tvg-id="湖南国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="湖南电信",湖南国际 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.240:9000
-#EXTINF:-1 tvg-id="湖南国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="湖南电信",湖南国际 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.102:1234
-#EXTINF:-1 tvg-id="湖南国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="湖南电信",湖南国际 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.124:9000
-#EXTINF:-1 tvg-id="湖南国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="湖南电信",湖南国际 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.124:1234
-#EXTINF:-1 tvg-id="湖南国际" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="湖南电信",湖南国际 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.102:9000
-#EXTINF:-1 tvg-id="湖南娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="湖南电信",湖南娱乐 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.105:9000
-#EXTINF:-1 tvg-id="湖南娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="湖南电信",湖南娱乐 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.121:9000
-#EXTINF:-1 tvg-id="湖南娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="湖南电信",湖南娱乐 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.105:1234
-#EXTINF:-1 tvg-id="湖南娱乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="湖南电信",湖南娱乐 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.121:1234
-#EXTINF:-1 tvg-id="湖南教育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E6%95%99%E8%82%B2.png" group-title="湖南电信",湖南教育 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.233:1234
-#EXTINF:-1 tvg-id="湖南教育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E6%95%99%E8%82%B2.png" group-title="湖南电信",湖南教育 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.233:9000
-#EXTINF:-1 tvg-id="湖南爱晚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%88%B1%E6%99%9A.png" group-title="湖南电信",湖南爱晚 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.109:1234
-#EXTINF:-1 tvg-id="湖南爱晚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%88%B1%E6%99%9A.png" group-title="湖南电信",湖南爱晚 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.123:9000
-#EXTINF:-1 tvg-id="湖南爱晚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%88%B1%E6%99%9A.png" group-title="湖南电信",湖南爱晚 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.123:1234
-#EXTINF:-1 tvg-id="湖南爱晚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%88%B1%E6%99%9A.png" group-title="湖南电信",湖南爱晚 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.109:9000
-#EXTINF:-1 tvg-id="湖南电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",湖南电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.119:9000
-#EXTINF:-1 tvg-id="湖南电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",湖南电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.106:9000
-#EXTINF:-1 tvg-id="湖南电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",湖南电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.119:1234
-#EXTINF:-1 tvg-id="湖南电影" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E5%BD%B1.png" group-title="湖南电信",湖南电影 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.106:1234
-#EXTINF:-1 tvg-id="湖南电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="湖南电信",湖南电视剧 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.118:9000
-#EXTINF:-1 tvg-id="湖南电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="湖南电信",湖南电视剧 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.108:1234
-#EXTINF:-1 tvg-id="湖南电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="湖南电信",湖南电视剧 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.118:1234
-#EXTINF:-1 tvg-id="湖南经视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="湖南电信",湖南经视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.116:9000
-#EXTINF:-1 tvg-id="湖南经视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="湖南电信",湖南经视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.103:1234
-#EXTINF:-1 tvg-id="湖南经视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="湖南电信",湖南经视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.116:1234
-#EXTINF:-1 tvg-id="湖南经视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="湖南电信",湖南经视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.103:9000
-#EXTINF:-1 tvg-id="湖南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="湖南电信",湖南都市 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.117:9000
-#EXTINF:-1 tvg-id="湖南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="湖南电信",湖南都市 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.104:1234
-#EXTINF:-1 tvg-id="湖南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="湖南电信",湖南都市 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.117:1234
-#EXTINF:-1 tvg-id="湖南都市" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="湖南电信",湖南都市 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.104:9000
-#EXTINF:-1 tvg-id="湘西文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%98%E8%A5%BF%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="湖南电信",湘西文化旅游 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.209:1234
-#EXTINF:-1 tvg-id="湘西文化旅游" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%98%E8%A5%BF%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="湖南电信",湘西文化旅游 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.209:9000
-#EXTINF:-1 tvg-id="湘西综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%98%E8%A5%BF%E7%BB%BC%E5%90%88.png" group-title="湖南电信",湘西综合 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.208:1234
-#EXTINF:-1 tvg-id="湘西综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E6%B9%98%E8%A5%BF%E7%BB%BC%E5%90%88.png" group-title="湖南电信",湘西综合 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.208:9000
 #EXTINF:-1 tvg-id="炫动卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%82%AB%E5%8A%A8%E5%8D%A1%E9%80%9A.png" group-title="辽宁联通",炫动卡通
 http://113.236.51.96:4022/rtp/232.0.0.103:1234
 #EXTINF:-1 tvg-id="热播剧场(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%83%AD%E6%92%AD%E5%89%A7%E5%9C%BA%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",热播剧场(轮播频道)HD
@@ -1161,25 +681,17 @@ http://113.236.51.96:4022/rtp/232.0.0.148:1234
 http://27.8.16.109:10000/rtp/225.0.4.50:7980
 #EXTINF:-1 tvg-id="爱综艺(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%88%B1%E7%BB%BC%E8%89%BA%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",爱综艺(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.51:7980
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",甘肃卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.94:9000
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",甘肃卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.94:1234
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",甘肃卫视 [辽宁联通]
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",甘肃卫视
 http://113.236.51.96:4022/rtp/232.0.0.50:1234
 #EXTINF:-1 tvg-id="甘肃卫视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86HD.png" group-title="重庆联通",甘肃卫视HD
 http://27.8.16.109:10000/rtp/225.0.4.181:7980
-#EXTINF:-1 tvg-id="生活时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="湖南电信",生活时尚 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.73:9000
-#EXTINF:-1 tvg-id="生活时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="辽宁联通",生活时尚 [辽宁联通]
+#EXTINF:-1 tvg-id="生活时尚" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="辽宁联通",生活时尚
 http://113.236.51.96:4022/rtp/232.0.0.107:1234
 #EXTINF:-1 tvg-id="生活时尚HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9AHD.png" group-title="重庆联通",生活时尚HD
 http://27.8.16.109:10000/rtp/225.0.4.241:7980
 #EXTINF:-1 tvg-id="电子体育" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%B5%E5%AD%90%E4%BD%93%E8%82%B2.png" group-title="辽宁联通",电子体育
 http://113.236.51.96:4022/rtp/232.0.0.24:1234
-#EXTINF:-1 tvg-id="电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="湖南电信",电视指南 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.61:9000
-#EXTINF:-1 tvg-id="电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="辽宁联通",电视指南 [辽宁联通]
+#EXTINF:-1 tvg-id="电视指南" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png" group-title="辽宁联通",电视指南
 http://113.236.51.96:4022/rtp/232.0.0.91:1234
 #EXTINF:-1 tvg-id="盘锦新闻" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%9B%98%E9%94%A6%E6%96%B0%E9%97%BB.png" group-title="辽宁联通",盘锦新闻
 http://113.236.51.96:4022/rtp/232.0.0.148:1234
@@ -1195,9 +707,7 @@ http://221.220.135.189:8168/rtp/239.3.1.127:8001
 http://113.236.51.96:4022/rtp/232.0.0.74:1234
 #EXTINF:-1 tvg-id="移动电视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%A7%BB%E5%8A%A8%E7%94%B5%E8%A7%86.png" group-title="辽宁联通",移动电视
 http://113.236.51.96:4022/rtp/232.0.0.165:1234
-#EXTINF:-1 tvg-id="第一剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="湖南电信",第一剧场 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.49:9000
-#EXTINF:-1 tvg-id="第一剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",第一剧场 [辽宁联通]
+#EXTINF:-1 tvg-id="第一剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",第一剧场
 http://113.236.51.96:4022/rtp/232.0.0.29:1234
 #EXTINF:-1 tvg-id="精彩影视HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E7%B2%BE%E5%BD%A9%E5%BD%B1%E8%A7%86HD.png" group-title="重庆联通",精彩影视HD
 http://27.8.16.109:10000/rtp/225.0.4.231:7980
@@ -1219,28 +729,12 @@ http://221.220.135.189:8168/rtp/239.3.1.160:8001
 http://221.220.135.189:8168/rtp/239.3.1.179:8001
 #EXTINF:-1 tvg-id="聚鲨环球精选" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%81%9A%E9%B2%A8%E7%8E%AF%E7%90%83%E7%B2%BE%E9%80%89.png" group-title="辽宁联通",聚鲨环球精选 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.207:1234
-#EXTINF:-1 tvg-id="芷江电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8A%B7%E6%B1%9F%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="湖南电信",芷江电视台 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.67:9000
-#EXTINF:-1 tvg-id="芷江电视台" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8A%B7%E6%B1%9F%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="湖南电信",芷江电视台 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.64:1234
-#EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8C%B6%E9%A2%91%E9%81%93.png" group-title="湖南电信",茶频道 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.239:1234
-#EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8C%B6%E9%A2%91%E9%81%93.png" group-title="湖南电信",茶频道 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.239:9000
-#EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8C%B6%E9%A2%91%E9%81%93.png" group-title="北京联通",茶频道 [北京联通]
+#EXTINF:-1 tvg-id="茶频道" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8C%B6%E9%A2%91%E9%81%93.png" group-title="北京联通",茶频道
 http://221.220.135.189:8168/rtp/239.3.1.165:8001
 #EXTINF:-1 tvg-id="茶频道HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%8C%B6%E9%A2%91%E9%81%93HD.png" group-title="重庆联通",茶频道HD
 http://27.8.16.109:10000/rtp/225.0.4.233:7980
 #EXTINF:-1 tvg-id="萌宠TV" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%90%8C%E5%AE%A0TV.png" group-title="北京联通",萌宠TV
 http://221.220.135.189:8168/rtp/239.3.1.102:8001
-#EXTINF:-1 tvg-id="衡阳文旅法治" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%A1%A1%E9%98%B3%E6%96%87%E6%97%85%E6%B3%95%E6%B2%BB.png" group-title="湖南电信",衡阳文旅法治
-http://118.248.155.235:8889/rtp/239.76.248.14:1234
-#EXTINF:-1 tvg-id="衡阳综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%A1%A1%E9%98%B3%E7%BB%BC%E5%90%88.png" group-title="湖南电信",衡阳综合
-http://118.248.155.235:8889/rtp/239.76.248.13:1234
-#EXTINF:-1 tvg-id="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",西藏卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.108:1234
-#EXTINF:-1 tvg-id="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",西藏卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.108:9000
 #EXTINF:-1 tvg-id="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="北京联通",西藏卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.166:8188
 #EXTINF:-1 tvg-id="西藏卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",西藏卫视 [辽宁联通]
@@ -1261,10 +755,6 @@ http://113.236.51.96:4022/rtp/232.0.0.203:1234
 http://221.220.135.189:8168/rtp/239.3.1.53:9136
 #EXTINF:-1 tvg-id="财富天下SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%B4%A2%E5%AF%8C%E5%A4%A9%E4%B8%8BSD.png" group-title="重庆联通",财富天下SD
 http://27.8.16.109:10000/rtp/225.0.4.112:7980
-#EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",贵州卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.198:1234
-#EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",贵州卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.198:9000
 #EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="北京联通",贵州卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.149:8076
 #EXTINF:-1 tvg-id="贵州卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",贵州卫视 [辽宁联通]
@@ -1281,10 +771,6 @@ http://113.236.51.96:4022/rtp/232.0.0.164:1234
 http://113.236.51.96:4022/rtp/232.0.0.168:1234
 #EXTINF:-1 tvg-id="辽宁北方" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E5%8C%97%E6%96%B9.png" group-title="辽宁联通",辽宁北方
 http://113.236.51.96:4022/rtp/232.0.0.151:1234
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",辽宁卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.197:1234
-#EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",辽宁卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.197:9000
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="北京联通",辽宁卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.210:8056
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",辽宁卫视 [辽宁联通]
@@ -1309,20 +795,10 @@ http://113.236.51.96:4022/rtp/232.0.0.154:1234
 http://113.236.51.96:4022/rtp/232.0.0.215:1234
 #EXTINF:-1 tvg-id="辽河新闻综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E8%BE%BD%E6%B2%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="辽宁联通",辽河新闻综合
 http://113.236.51.96:4022/rtp/232.0.0.214:1234
-#EXTINF:-1 tvg-id="郴州综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%83%B4%E5%B7%9E%E7%BB%BC%E5%90%88.png" group-title="湖南电信",郴州综合 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.75:1234
-#EXTINF:-1 tvg-id="郴州综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%83%B4%E5%B7%9E%E7%BB%BC%E5%90%88.png" group-title="湖南电信",郴州综合 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.75:9000
-#EXTINF:-1 tvg-id="都市剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png" group-title="湖南电信",都市剧场 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.74:9000
-#EXTINF:-1 tvg-id="都市剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",都市剧场 [辽宁联通]
+#EXTINF:-1 tvg-id="都市剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",都市剧场
 http://113.236.51.96:4022/rtp/232.0.0.149:1234
 #EXTINF:-1 tvg-id="都市剧场HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BAHD.png" group-title="重庆联通",都市剧场HD
 http://27.8.16.109:10000/rtp/225.0.4.235:7980
-#EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",重庆卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.92:1234
-#EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",重庆卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.92:9000
 #EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="北京联通",重庆卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.122:8160
 #EXTINF:-1 tvg-id="重庆卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",重庆卫视 [辽宁联通]
@@ -1351,50 +827,26 @@ http://27.8.16.109:10000/rtp/225.0.4.215:7980
 http://27.8.16.109:10000/rtp/225.0.4.193:7980
 #EXTINF:-1 tvg-id="重庆红岩文化HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%8D%E5%BA%86%E7%BA%A2%E5%B2%A9%E6%96%87%E5%8C%96HD.png" group-title="重庆联通",重庆红岩文化HD
 http://27.8.16.109:10000/rtp/225.0.4.196:7980
-#EXTINF:-1 tvg-id="金色学堂" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E8%89%B2%E5%AD%A6%E5%A0%82.png" group-title="湖南电信",金色学堂 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.75:9000
-#EXTINF:-1 tvg-id="金色学堂" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E8%89%B2%E5%AD%A6%E5%A0%82.png" group-title="辽宁联通",金色学堂 [辽宁联通]
+#EXTINF:-1 tvg-id="金色学堂" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E8%89%B2%E5%AD%A6%E5%A0%82.png" group-title="辽宁联通",金色学堂
 http://113.236.51.96:4022/rtp/232.0.0.133:1234
 #EXTINF:-1 tvg-id="金色频道HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E8%89%B2%E9%A2%91%E9%81%93HD.png" group-title="重庆联通",金色频道HD
 http://27.8.16.109:10000/rtp/225.0.4.239:7980
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="湖南电信",金鹰卡通 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.120:1234
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="湖南电信",金鹰卡通 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.120:9000
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="湖南电信",金鹰卡通 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.107:1234
-#EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="湖南电信",金鹰卡通 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.107:9000
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="北京联通",金鹰卡通 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.51:9252
+#EXTINF:-1 tvg-id="金鹰卡通" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="辽宁联通",金鹰卡通 [辽宁联通]
+http://113.236.51.96:4022/rtp/232.0.0.90:1234
 #EXTINF:-1 tvg-id="金鹰卡通SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9ASD.png" group-title="重庆联通",金鹰卡通SD
 http://27.8.16.109:10000/rtp/225.0.4.46:7980
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="湖南电信",金鹰纪实 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.110:9000
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="湖南电信",金鹰纪实 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.110:1234
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="湖南电信",金鹰纪实 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.252.122:9000
-#EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="湖南电信",金鹰纪实 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.245.122:1234
 #EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="北京联通",金鹰纪实 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.58:8156
-#EXTINF:-1 tvg-id="长沙嘉丽购" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%95%BF%E6%B2%99%E5%98%89%E4%B8%BD%E8%B4%AD.png" group-title="湖南电信",长沙嘉丽购
-http://118.248.155.235:8889/rtp/239.76.246.245:1234
-#EXTINF:-1 tvg-id="长沙政法" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%95%BF%E6%B2%99%E6%94%BF%E6%B3%95.png" group-title="湖南电信",长沙政法
-http://118.248.155.235:8889/rtp/239.76.253.122:9000
-#EXTINF:-1 tvg-id="长沙综合" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%95%BF%E6%B2%99%E7%BB%BC%E5%90%88.png" group-title="湖南电信",长沙综合
-http://118.248.155.235:8889/rtp/239.76.253.121:9000
-#EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",陕西卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.76:9000
+#EXTINF:-1 tvg-id="金鹰纪实" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%87%91%E9%B9%B0%E7%BA%AA%E5%AE%9E.png" group-title="辽宁联通",金鹰纪实 [辽宁联通]
+http://113.236.51.96:4022/rtp/232.0.0.163:1234
 #EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="北京联通",陕西卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.41:8140
 #EXTINF:-1 tvg-id="陕西卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",陕西卫视 [辽宁联通]
 http://113.236.51.96:4022/rtp/232.0.0.35:1234
 #EXTINF:-1 tvg-id="陕西卫视SD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86SD.png" group-title="重庆联通",陕西卫视SD
 http://27.8.16.109:10000/rtp/225.0.4.36:7980
-#EXTINF:-1 tvg-id="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",青海卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.132:9000
 #EXTINF:-1 tvg-id="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="北京联通",青海卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.44:8184
 #EXTINF:-1 tvg-id="青海卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",青海卫视 [辽宁联通]
@@ -1403,28 +855,16 @@ http://113.236.51.96:4022/rtp/232.0.0.101:1234
 http://27.8.16.109:10000/rtp/225.0.4.39:7980
 #EXTINF:-1 tvg-id="音乐现场(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%9F%B3%E4%B9%90%E7%8E%B0%E5%9C%BA%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",音乐现场(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.148:7980
-#EXTINF:-1 tvg-id="风云剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="湖南电信",风云剧场 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.50:9000
-#EXTINF:-1 tvg-id="风云剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",风云剧场 [辽宁联通]
+#EXTINF:-1 tvg-id="风云剧场" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png" group-title="辽宁联通",风云剧场
 http://113.236.51.96:4022/rtp/232.0.0.45:1234
-#EXTINF:-1 tvg-id="风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="湖南电信",风云足球 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.52:9000
-#EXTINF:-1 tvg-id="风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="辽宁联通",风云足球 [辽宁联通]
+#EXTINF:-1 tvg-id="风云足球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png" group-title="辽宁联通",风云足球
 http://113.236.51.96:4022/rtp/232.0.0.52:1234
-#EXTINF:-1 tvg-id="风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="湖南电信",风云音乐 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.254.51:9000
-#EXTINF:-1 tvg-id="风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="辽宁联通",风云音乐 [辽宁联通]
+#EXTINF:-1 tvg-id="风云音乐" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png" group-title="辽宁联通",风云音乐
 http://113.236.51.96:4022/rtp/232.0.0.47:1234
-#EXTINF:-1 tvg-id="高尔夫网球" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png" group-title="湖南电信",高尔夫网球
-http://118.248.155.235:8889/rtp/239.76.254.62:9000
 #EXTINF:-1 tvg-id="高网(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%AB%98%E7%BD%91%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",高网(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.166:7980
 #EXTINF:-1 tvg-id="魅力时尚(轮播频道)HD" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%AD%85%E5%8A%9B%E6%97%B6%E5%B0%9A%28%E8%BD%AE%E6%92%AD%E9%A2%91%E9%81%93%29HD.png" group-title="重庆联通",魅力时尚(轮播频道)HD
 http://27.8.16.109:10000/rtp/225.0.4.49:7980
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",黑龙江卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.253.200:9000
-#EXTINF:-1 tvg-id="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="湖南电信",黑龙江卫视 [湖南电信]
-http://118.248.155.235:8889/rtp/239.76.246.200:1234
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="北京联通",黑龙江卫视 [北京联通]
 http://221.220.135.189:8168/rtp/239.3.1.133:8016
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="辽宁联通",黑龙江卫视 [辽宁联通]
